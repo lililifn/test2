@@ -1,0 +1,26 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Collecting configargparse
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/31/28/d28211d29bcc3620b1fece85a65ce5bb22f18670a03cd28ea4b75ede270c/configargparse-1.7.1-py3-none-any.whl (25 kB)
+Collecting nbformat
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/a9/82/0340caa499416c78e5d8f5f05947ae4bc3cba53c9f038ab6e9ed964e22f1/nbformat-5.10.4-py3-none-any.whl (78 kB)
+Collecting fastjsonschema>=2.15 (from nbformat)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/cb/a8/20d0723294217e47de6d9e2e40fd4a9d2f7c4b6ef974babd482a59743694/fastjsonschema-2.21.2-py3-none-any.whl (24 kB)
+Collecting jsonschema>=2.6 (from nbformat)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/bf/9c/8c95d856233c1f82500c2450b8c68576b4cf1c871db3afac5c34ff84e6fd/jsonschema-4.25.1-py3-none-any.whl (90 kB)
+Collecting jupyter-core!=5.0.*,>=4.12 (from nbformat)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/2f/57/6bffd4b20b88da3800c5d691e0337761576ee688eb01299eae865689d2df/jupyter_core-5.8.1-py3-none-any.whl (28 kB)
+Collecting traitlets>=5.1 (from nbformat)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/00/c0/8f5d070730d7836adc9c9b6408dec68c6ced86b304a9b26a14df072a6e8c/traitlets-5.14.3-py3-none-any.whl (85 kB)
+Requirement already satisfied: attrs>=22.2.0 in /home/lk/.conda/envs/lygra/lib/python3.9/site-packages (from jsonschema>=2.6->nbformat) (25.3.0)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=2.6->nbformat)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Collecting referencing>=0.28.4 (from jsonschema>=2.6->nbformat)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/c1/b1/3baf80dc6d2b7bc27a95a67752d0208e410351e3feb4eb78de5f77454d8d/referencing-0.36.2-py3-none-any.whl (26 kB)
+Collecting rpds-py>=0.7.1 (from jsonschema>=2.6->nbformat)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/74/e5/5903f92e41e293b07707d5bf00ef39a0eb2af7190aff4beaf581a6591510/rpds_py-0.27.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (384 kB)
+Collecting platformdirs>=2.5 (from jupyter-core!=5.0.*,>=4.12->nbformat)
+  Downloading https://pypi.tuna.tsinghua.edu.cn/packages/40/4b/2028861e724d3bd36227adfa20d3fd24c3fc6d52032f4a93c133be5d17ce/platformdirs-4.4.0-py3-none-any.whl (18 kB)
+Requirement already satisfied: typing-extensions>=4.4.0 in /home/lk/.conda/envs/lygra/lib/python3.9/site-packages (from referencing>=0.28.4->jsonschema>=2.6->nbformat) (4.15.0)
+Installing collected packages: fastjsonschema, traitlets, rpds-py, platformdirs, configargparse, referencing, jupyter-core, jsonschema-specifications, jsonschema, nbformat
+
+Successfully installed configargparse-1.7.1 fastjsonschema-2.21.2 jsonschema-4.25.1 jsonschema-specifications-2025.9.1 jupyter-core-5.8.1 nbformat-5.10.4 platformdirs-4.4.0 referencing-0.36.2 rpds-py-0.27.1 traitlets-5.14.3
